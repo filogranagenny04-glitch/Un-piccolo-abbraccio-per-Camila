@@ -1,0 +1,16 @@
+{
+  "name": "Un abbraccio per Camila",
+  "short_name": "Abbraccio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8f4",
+  "theme_color": "#f8e9ed",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
